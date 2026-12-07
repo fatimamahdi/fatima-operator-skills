@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo Reality Check (Fatima Mahdi System)"
+  short_description: "Audit GitHub hype against technical reality"
+  default_prompt: "Use $repo-reality-check to investigate this GitHub repository and tell me whether it is credible, secure, maintained, and worth adopting."
