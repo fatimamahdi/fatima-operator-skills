@@ -10,6 +10,7 @@ Built by Fatima Mahdi, Growth, GTM and Transformation Advisor ([fatimamahdi.com]
 
 | Skill | What it does |
 |---|---|
+| [Creative Strategy](skills/creative-strategy/) | Views but no orders? Before you make more posts or ads, find where customers stop, what the evidence says, one hypothesis and one test. Then it builds the brief, the idea and the channel plan. Asks about your business first, never guesses. |
 | [Repo Reality Check](skills/repo-reality-check/) | Know what a GitHub project actually is before you trust it. Sorts every finding into Proof (shown), Promise (only said) or Gap (not yet known), then checks maintenance, security, licence, cost and fit. |
 
 ## Install (60 seconds)
@@ -18,7 +19,7 @@ Built by Fatima Mahdi, Growth, GTM and Transformation Advisor ([fatimamahdi.com]
 npx skills add fatimamahdi/fatima-operator-skills
 ```
 
-Or copy `skills/repo-reality-check/` into `~/.codex/skills/` (Codex) or `~/.claude/skills/` (Claude Code), then ask: "Run Repo Reality Check on <repo URL>".
+Or copy a skill folder (for example `skills/creative-strategy/`) into `~/.codex/skills/` (Codex) or `~/.claude/skills/` (Claude Code), then ask: "Use Creative Strategy: we get views but no orders" or "Run Repo Reality Check on <repo URL>".
 
 ## Examples
 
