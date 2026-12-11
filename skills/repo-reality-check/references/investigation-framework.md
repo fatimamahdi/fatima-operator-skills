@@ -101,7 +101,7 @@ Never state that software is secure because no vulnerability was found. State th
 
 ## 9. Adoption fit
 
-Evaluate against the user's actual constraints (and any standing `{{CONSTRAINTS}}` set in SKILL.md):
+Evaluate against the user's actual constraints (and the standing rules they gave in Step 0):
 
 - functional coverage and gaps;
 - setup complexity and required skills;

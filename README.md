@@ -12,6 +12,7 @@ Built by Fatima Mahdi, Growth, GTM and Transformation Advisor ([fatimamahdi.com]
 |---|---|
 | [Creative Strategy](skills/creative-strategy/) | Views but no orders? Before you make more posts or ads, find where customers stop, what the evidence says, one hypothesis and one test. Then it builds the brief, the idea and the channel plan. Asks about your business first, never guesses. |
 | [Repo Reality Check](skills/repo-reality-check/) | Know what a GitHub project actually is before you trust it. Sorts every finding into Proof (shown), Promise (only said) or Gap (not yet known), then checks maintenance, security, licence, cost and fit. |
+| [Arabic Writing and Grammar](skills/arabic-writing-grammar/) | Arabic text that reads as if a careful native writer wrote it. Writes, translates into Arabic, rewrites or proofreads Arabic-first, in the right register, and checks the grammar that changes spelling and meaning. Never changes your numbers, names or quotes. |
 
 ## Install (60 seconds)
 

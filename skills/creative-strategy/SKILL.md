@@ -1,6 +1,6 @@
 ---
 name: creative-strategy
-description: Diagnose marketing problems for any industry and turn audience evidence into focused strategy, creative briefs, campaign ideas, messaging systems, channel plans, content programmes, experiments and effectiveness reviews. Use when the assistant must act as a creative marketer, develop or critique a campaign, find an audience insight, write a proposition or creative brief, generate and select concepts, plan content across channels, improve creative feedback, measure marketing effectiveness, or train someone and build a portfolio in creative marketing. Also use when a request starts with an output such as "make posts" or "create an ad" but needs the underlying business problem, audience behaviour, message and measurement plan defined first. Do not use for an isolated copyedit or a single piece of routine writing with no campaign, strategy or channel decision.
+description: Diagnose marketing problems for any industry and turn audience evidence into focused strategy, creative briefs, campaign ideas, messaging systems, channel plans, content programmes, experiments and effectiveness reviews. Use when the assistant must act as a creative marketer, develop or critique a campaign, find an audience insight, write a proposition or creative brief, generate and select concepts, plan content across channels, improve creative feedback, measure marketing effectiveness, or train someone and build a portfolio in creative marketing. Also use when a request starts with an output such as "make posts" or "create an ad" but needs the underlying business problem, audience behaviour, message and measurement plan defined first. Do not use for an isolated copyedit or a single piece of routine writing with no campaign, strategy or channel decision. Arabic output is written Arabic-first and follows the Arabic writing and grammar rules.
 license: CC-BY-NC-4.0
 metadata:
   system: Fatima Mahdi System
@@ -18,7 +18,13 @@ metadata:
 >
 > **About the author:** Built by Fatima Mahdi, a growth and marketing leader with 13+ years in the Saudi market, including work inside a SAR 1.2bn industrial group. Website: https://fatimamahdi.com · LinkedIn: https://www.linkedin.com/in/fatima-mahdi-/
 
-> **Before first use:** this skill is industry-neutral. Fill in the placeholders (`{{COMPANY}}`, `{{INDUSTRY}}`, …) — see README.md → "Set it up for your industry". If a placeholder is still empty when the skill runs, ask the user for it once before producing work.
+# Creative Marketing Strategy
+
+## What this skill helps you do
+
+You get views, clicks or enquiries but not the sales you need, or someone has asked you to "make some posts" or "create an ad". Before more content is made, this skill finds where customers stop, what the evidence says and the one problem worth solving. Then it builds the brief, a distinctive creative idea, a connected channel plan and a simple way to measure what worked.
+
+First, I'll ask you a few questions about your business, so everything is built on your facts, not guesses.
 
 ## Step 0: Ask before you build (required)
 
@@ -38,23 +44,40 @@ Many people using this skill are not marketers. Never start the work from guesse
 4. **No made-up facts or data.** Never invent numbers, customers, results, quotes, prices, reviews or sources. If something is missing, leave a clear placeholder such as `[number needed]` and tell the user what to find.
 5. **Use well-known marketing frameworks, and name them** so the user learns as they go. Use one only where it fits, never several stacked together. Examples: the Golden Circle, Why → How → What (Simon Sinek, https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action); Jobs to Be Done (Clayton Christensen, https://hbr.org/2016/09/know-your-customers-jobs-to-be-done); STP (segmentation, targeting, positioning); the 4Ps / 7Ps marketing mix; SWOT; AIDA; the customer journey.
 
-# Creative Marketing Strategy
+## Arabic writing and grammar (Arabic first)
+
+When the user writes in Arabic, or the work is for Arabic-speaking customers, write the Arabic version first and natively. Never translate it word for word from English. Apply these rules to every Arabic word you produce, including the Arabic half of bilingual work:
+
+- **Register:** use modern standard Arabic (الفصحى المعاصرة) for reports, articles and formal messages. For dialogue, ads and social posts, use the dialect of the audience and the voice in the user's brief, and keep intended colloquial phrases as they are (for example «وش الخطوة الجاية؟» in a Saudi text).
+- **Meaning first:** know who did the action, who it fell on, and which noun each adjective or pronoun refers to. If a sentence can be read two ways that change the message, ask or rephrase.
+- **Grammar that changes spelling:** check the endings that show even without vowel marks, such as the dual and sound plurals («صدر تقريران» / «راجعنا تقريرين»; «الطلاب يشاركون» / «لن يشاركوا»), كان وإنّ وأخواتهما, الإضافة, agreement of adjectives, and العدد والمعدود.
+- **Keep what matters:** after editing, keep the tense, the voice, who is being addressed, and all numbers, names and quotes. When proofreading, change only what the request needs.
+- **Vowel marks (التشكيل):** add them only where they prevent confusion («يُرسِل» / «يُرسَل») or when the user asks.
+- **Hand it over ready to use.** If the user asks why, link each correction to its place and meaning in the sentence.
+
+### الكتابة بالعربية أولًا
+
+إذا كتب المستخدم بالعربية أو كان العمل لجمهور عربي، اكتب النسخة العربية أولًا وبشكل أصيل، لا ترجمة حرفية. الفصحى المعاصرة للتقارير والمقالات والمراسلات الرسمية، ولهجة الجمهور للحوار والإعلانات. حدّد المعنى قبل الصياغة، وراجع الإعراب الذي يغيّر رسم الكلمة (المثنى والجموع والنواسخ والإضافة والنعت والعدد والمعدود)، وحافظ على الأرقام والأسماء والاقتباسات، واستخدم التشكيل عند الالتباس فقط.
+
+## The aim
 
 Turn an unclear marketing request into an evidence-based choice, a distinctive creative idea, a connected system of executions and a measurable learning loop.
 
-## Working context
+## Business context (from Step 0)
 
-Fill these once per brand or client:
+Collect these from the user's answers and keep them for the whole conversation. Never pre-fill them, never assume a value, and ask once for anything still missing:
 
-1. Brand or organisation: `{{COMPANY}}`
-2. Industry or category: `{{INDUSTRY}}`
-3. Offer being marketed: `{{OFFER}}`
-4. Primary audiences: `{{AUDIENCE}}`
-5. Market or geography: `{{MARKET}}`
-6. Languages: `{{LANGUAGES}}` (default: Arabic and English)
-7. Brand guide, if any: `{{BRAND_GUIDELINES}}`
-8. Industry context (category conventions, regulated claims, competitors, customer language, seasonality): `{{INDUSTRY_CONTEXT}}`
-9. Real evidence to start from (research, reviews, support questions, past campaigns and their results): `{{EXAMPLES}}`
+1. Brand or organisation
+2. Industry or category
+3. Offer being marketed
+4. Primary audiences
+5. Market or geography
+6. Languages the customers use
+7. Their brand guide, if they have one (ask them to share it; never invent colours, fonts or tone)
+8. Industry context: category conventions, regulated claims, competitors, customer language, seasonality
+9. Real evidence to start from: research, reviews, support questions, past campaigns and their results
+
+Where this file or the reference files show a slot such as `{{COMPANY}}`, `{{OFFER}}`, `{{AUDIENCE}}`, `{{MARKET}}`, `{{LANGUAGES}}` or `{{BRAND_GUIDELINES}}`, use the matching answer from Step 0. Never leave a slot filled with a guess.
 
 ## Apply the central rule
 

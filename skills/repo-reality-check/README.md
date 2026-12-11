@@ -5,20 +5,18 @@
 
 Checks a GitHub project you saw promoted online against what the code actually shows: every finding sorted into **Proof**, **Promise** or **Gap**, a claim-versus-evidence table, security and maintenance review, a scorecard and an Adopt / Pilot / Watch / Avoid / Not enough evidence verdict. For any team deciding whether to use an open-source tool.
 
-## Set it up for your industry (do this before first use)
+## Set it up for your business
 
-This skill is industry-neutral. Before you use it, open `SKILL.md` and replace every placeholder in double curly brackets with your own details, or delete the "Default context" section if you prefer to give context each time. Search for `{{` to find them all.
+Nothing to edit. The skill opens by telling you what it will help you do, then asks about your organisation, what you want the project for, what "good" looks like and your standing rules (platforms, budget, where data may live, compliance). It never assumes them.
 
-| Placeholder | What to put there | Example |
-|---|---|---|
-| `{{COMPANY}}` | Your organisation | Northwind Analytics |
-| `{{INDUSTRY}}` | Your industry | B2B SaaS (sales analytics) |
-| `{{CONSTRAINTS}}` | Standing rules every tool must meet | macOS and Linux only; customer data stays in the EU; SOC 2 controls; no paid API above USD 200 a month |
+## How to use, step by step
 
-The files in `references/` (investigation framework and deliverable template) need no changes.
-
-## How to use
-Ask for what you need in plain words. It will ask you a few questions first (your business, industry, audience and where they gather, your goal and any limits), skip what you have already told it, and play back what it understood for you to confirm. It never makes up numbers, customers or results. Then it does the work.
+1. Install the skill (see "How to install" below).
+2. Ask in plain words, for example: "Run Repo Reality Check on <repository link>."
+3. The skill tells you what it will help you do, then asks a few short questions with example answers: your business and industry, what you want the project for, what "good" looks like, and your limits.
+4. It plays back what it understood. Confirm or correct it.
+5. It reads the project without running it, turns the promotion into testable claims and checks each one.
+6. You get the verdict (Adopt, Pilot, Watch, Avoid or Not enough evidence), a claim-versus-evidence table with links, a scorecard and the smallest next check for every open Gap.
 
 ## How to install
 - Claude Code / Claude apps: copy this folder into your skills folder (for example `~/.claude/skills/repo-reality-check/`).
@@ -33,9 +31,15 @@ Created by **Fatima Mahdi**, Growth, GTM and Transformation Advisor (https://fat
 
 **Repo Reality Check: تأكّد من حقيقة المشروع قبل ما تعتمده** — تقارن ما يُروَّج له عن مشروع مفتوح المصدر بما يثبته الكود فعلًا، وتفرز كل نتيجة إلى: دليل (Proof)، أو وعد (Promise)، أو فجوة (Gap)، وتقيّم الأمان والصيانة والترخيص، ثم تعطي حكمًا: اعتماد، تجربة محدودة، مراقبة، تجنّب، أو أدلة غير كافية.
 
-**جهّزها لمجالك قبل أول استخدام:** افتح ملف `SKILL.md` وابحث عن `{{`، واكتب اسم جهتك (`{{COMPANY}}`) ومجالك (`{{INDUSTRY}}`) وشروطك الثابتة (`{{CONSTRAINTS}}`) مثل مكان حفظ البيانات والميزانية والأنظمة.
+**ما تحتاج تعدّل أي ملف:** المهارة تبدأ بتعريف بسيط عن اللي بتساعدك فيه، وبعدها تسألك عن جهتك ووش تبي من المشروع وشروطك الثابتة مثل الأنظمة والميزانية ومكان حفظ البيانات.
 
-**طريقة الاستخدام:** بتسألك المهارة أسئلة قصيرة أول (عن نشاطك وقطاعك وجمهورك ووين يتجمعون وهدفك)، وتعيد لك فهمها عشان تأكده، وما تخترع أرقام ولا نتائج، وبعدها تبدأ الشغل.
+**طريقة الاستخدام خطوة بخطوة:**
+١. ثبّت المهارة.
+٢. اكتب طلبك ببساطة، مثلاً: «سوّ Repo Reality Check على رابط المشروع».
+٣. بتعرّفك المهارة باللي بتسويه، وبعدها تسألك أسئلة قصيرة مع أمثلة تختار منها.
+٤. بتعيد لك فهمها، أكّده أو صحّحه.
+٥. تقرأ المشروع بدون ما تشغّله، وتحوّل الكلام الترويجي إلى ادعاءات تتحقق منها وحدة وحدة.
+٦. تستلم الحكم وجدول الادعاء مقابل الدليل مع الروابط والخطوة الجاية لكل فجوة.
 
 **الترخيص:** من إعداد فاطمة مهدي (fatimamahdi.com). مجانية للاستخدام مع ذكر المصدر، حتى داخل شركتك أو وظيفتك، والبيع غير مسموح (CC BY-NC 4.0 + إذن الاستخدام الخاص).
 

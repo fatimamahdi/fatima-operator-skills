@@ -5,25 +5,18 @@
 
 A 12-stage method that turns a vague marketing request ("make some posts", "we need an ad") into a diagnosed problem, an evidence-backed insight, one proposition, a selected creative idea, a connected channel system and a measurement plan. It also covers creative feedback, experiments and training creative marketers. For marketers, strategists, founders and agencies in any industry.
 
-## Set it up for your industry (do this before first use)
+## Set it up for your business
 
-This skill is industry-neutral. Before you use it, open `SKILL.md` (and any file in `references/`) and replace every placeholder in double curly brackets with your own details. Search for `{{` to find them all.
+Nothing to edit. The skill opens by telling you what it will help you do, then asks about your business, offer, audience, market and goal. Use your own facts: past campaigns, customer questions, reviews and results make the work much better. If you have a brand guide, share it when asked. The skill never invents colours, fonts, tone or numbers.
 
-| Placeholder | What to put there | Example |
-|---|---|---|
-| `{{COMPANY}}` | Your brand or client name | Northgate Homes |
-| `{{INDUSTRY}}` | Your industry or category | Residential real estate |
-| `{{OFFER}}` | The product, service or offer being marketed | Off-plan two-bedroom apartments |
-| `{{AUDIENCE}}` | Who the campaign must move | Renting couples who think buying is out of reach |
-| `{{MARKET}}` | Country, region or city (used for culture, law and consent checks) | Dubai, UAE |
-| `{{LANGUAGES}}` | Campaign languages | Arabic and English (default) |
-| `{{BRAND_GUIDELINES}}` | Your brand guide, if any | "Brand book 2026, tone section" |
-| `{{INDUSTRY_CONTEXT}}` | Category conventions, regulated claims, competitors, customer language, seasonality | "Payment-plan claims need regulator wording; peak interest after salary week" |
-| `{{EXAMPLES}}` | Real evidence: research, reviews, support questions, past campaigns and results | Ten recent enquiry questions from the sales team |
+## How to use, step by step
 
-Then add one or two real examples from your industry where the skill says `{{EXAMPLES}}` (a past campaign, a typical customer question, a product). The skill works best when the examples are yours.
-
-Tip: keep a short "industry context" note (offers, prices, rules, competitors, words your customers use) and paste it into the `{{INDUSTRY_CONTEXT}}` field.
+1. Install the skill (see "How to install" below).
+2. Ask in plain words, for example: "Use Creative Strategy: we get views but no orders."
+3. The skill tells you what it will help you do, then asks up to 8 short questions with example answers to pick from: your business, market, stage, audience, where your customers gather, your goal, and the proof and limits you have. It also asks what you see today, what you have tried and which channels you use.
+4. Answer what you can. Say "I don't know" where you don't; it will leave a clear `[needed]` gap rather than guess.
+5. It plays back what it understood in a few lines. Confirm or correct it.
+6. You get the diagnosis, the audience insight, one proposition, creative routes with a recommended idea, the channel plan, example executions and a measurement plan, plus the open questions and the next action.
 
 ## What is inside
 - `SKILL.md` — central rule, seven modes, evidence boundary, 12-stage workflow, stage gates, ten creative lenses, feedback method, metrics, response order.
@@ -45,7 +38,15 @@ Created by **Fatima Mahdi**, Growth, GTM and Transformation Advisor (https://fat
 
 **الاستراتيجية التسويقية الإبداعية** — منهجية من ١٢ مرحلة تحوّل طلباً تسويقياً مبهماً إلى مشكلة واضحة، ورؤية مبنية على دليل، ووعد واحد، وفكرة إبداعية مختارة، ومنظومة قنوات مترابطة، وخطة قياس.
 
-**جهّزها لمجالك قبل أول استخدام:** افتح ملف `SKILL.md` وملفات `references/` وابحث عن `{{`، واستبدل كل خانة باسم شركتك (`{{COMPANY}}`) ومجالك (`{{INDUSTRY}}`) وعرضك (`{{OFFER}}`) وجمهورك (`{{AUDIENCE}}`) وسوقك (`{{MARKET}}`)، وأضف أدلة حقيقية من مجالك مكان `{{EXAMPLES}}`.
+**ما تحتاج تعدّل أي ملف:** المهارة تبدأ بتعريف بسيط عن اللي بتساعدك فيه، وبعدها تسألك عن نشاطك وعرضك وجمهورك وسوقك وهدفك. شاركها بياناتك الحقيقية ودليل علامتك التجارية إذا عندك، وما راح تخترع ألوان ولا خطوط ولا أرقام.
+
+**طريقة الاستخدام خطوة بخطوة:**
+١. ثبّت المهارة.
+٢. اكتب طلبك ببساطة، مثلاً: «استخدم Creative Strategy: عندنا مشاهدات بس ما في طلبات».
+٣. بتعرّفك المهارة باللي بتسويه، وبعدها تسألك أسئلة قصيرة مع أمثلة تختار منها.
+٤. جاوب على اللي تعرفه، واللي ما تعرفه بتتركه فجوة واضحة بدل ما تخمّن.
+٥. بتعيد لك فهمها في سطور قليلة، أكّده أو صحّحه.
+٦. تستلم التشخيص والفكرة الإبداعية وخطة القنوات وطريقة القياس والخطوة الجاية.
 
 **الترخيص:** من إعداد فاطمة مهدي (fatimamahdi.com). مجانية للاستخدام مع ذكر المصدر، حتى داخل شركتك أو وظيفتك، والبيع غير مسموح (CC BY-NC 4.0 + إذن الاستخدام الخاص).
 
