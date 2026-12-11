@@ -1,4 +1,4 @@
-# Fatima Operator Skills
+# Fatima Marketing Agency Skills
 
 **Agent skills for seeing the real problem, making the decision, and moving work forward.**
 
