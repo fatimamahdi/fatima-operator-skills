@@ -5,6 +5,10 @@
 ## What this skill helps you do
 You saw a GitHub project promoted online and want to know if it is real before your team relies on it. The skill compares what is said with what the code, history and releases show, and ends with a clear decision: Adopt, Pilot, Watch, Avoid or Not enough evidence.
 
+- **Function:** check a promoted GitHub project against what its code, history and releases actually show. Shelf: cross-shelf (tools). Bundle: B08 Marketing operations & learning.
+- **Output:** the verdict (Adopt, Pilot, Watch, Avoid or Not enough evidence), a claim-versus-evidence table with links, findings, a scorecard, red flags and good signs, and the smallest next check for each open Gap.
+- **Workflow:** 1) Step 0 questions; 2) play back what was understood; 3) turn the promotion into testable claims; 4) read the code, history and releases without running them; 5) label every finding Proof, Promise or Gap; 6) score and hand over the decision.
+
 ## Step by step
 1. Install: copy the `repo-reality-check` folder into your assistant's skills folder, or paste `SKILL.md` and the `references/` files into its instructions.
 2. Ask in plain words: "Run Repo Reality Check on <repository link>."
@@ -25,6 +29,10 @@ Built by Fatima Mahdi, a growth and marketing leader with 13+ years in the Saudi
 
 ## وش تساعدك فيه المهارة
 شفت مشروع على GitHub يتروّج له وتبي تعرف إذا هو حقيقي قبل ما يعتمد عليه فريقك. المهارة تقارن الكلام بما يثبته الكود والتاريخ والإصدارات، وتعطيك حكم واضح: اعتماد، تجربة محدودة، مراقبة، تجنّب، أو أدلة غير كافية.
+
+- **الوظيفة:** التحقق من مشروع على GitHub يتروّج له، بمقارنة الكلام بما يثبته الكود والتاريخ والإصدارات.
+- **المخرجات:** الحكم (اعتماد، تجربة محدودة، مراقبة، تجنّب، أو أدلة غير كافية)، وجدول الادعاء مقابل الدليل مع الروابط، وبطاقة تقييم، والخطوة الجاية لكل فجوة.
+- **سير العمل:** أسئلة قصيرة، ثم ملخص الفهم، ثم تحويل الكلام الترويجي إلى ادعاءات، ثم قراءة الكود بدون تشغيله، ثم تصنيف كل نتيجة دليل أو وعد أو فجوة، ثم التقييم والتسليم.
 
 ## خطوة بخطوة
 ١. ثبّت المهارة: انسخ مجلد `repo-reality-check` في مجلد المهارات عند مساعدك.

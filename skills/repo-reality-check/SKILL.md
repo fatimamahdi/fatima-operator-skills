@@ -26,6 +26,10 @@ You saw a GitHub project promoted online and want to know if it is real before y
 
 First, I'll ask you a few questions about your business, so the decision fits how you will use the project.
 
+- **Function:** check a promoted GitHub project against what its code, history and releases actually show. Shelf: cross-shelf (tools). Bundle: B08 Marketing operations & learning.
+- **Output:** the verdict (Adopt, Pilot, Watch, Avoid or Not enough evidence), a claim-versus-evidence table with links, findings, a scorecard, red flags and good signs, and the smallest next check for each open Gap.
+- **Workflow:** 1) Step 0 questions; 2) play back what was understood; 3) turn the promotion into testable claims; 4) read the code, history and releases without running them; 5) label every finding Proof, Promise or Gap; 6) score and hand over the decision.
+
 ## Step 0: Ask before you build (required)
 
 Many people using this skill are not marketers. Never start the work from guesses. Before you plan, write, design, check or recommend anything:

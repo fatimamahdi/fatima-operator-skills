@@ -5,6 +5,10 @@
 
 Checks a GitHub project you saw promoted online against what the code actually shows: every finding sorted into **Proof**, **Promise** or **Gap**, a claim-versus-evidence table, security and maintenance review, a scorecard and an Adopt / Pilot / Watch / Avoid / Not enough evidence verdict. For any team deciding whether to use an open-source tool.
 
+- **Function:** check a promoted GitHub project against what its code, history and releases actually show. Shelf: cross-shelf (tools). Bundle: B08 Marketing operations & learning.
+- **Output:** the verdict (Adopt, Pilot, Watch, Avoid or Not enough evidence), a claim-versus-evidence table with links, findings, a scorecard, red flags and good signs, and the smallest next check for each open Gap.
+- **Workflow:** 1) Step 0 questions; 2) play back what was understood; 3) turn the promotion into testable claims; 4) read the code, history and releases without running them; 5) label every finding Proof, Promise or Gap; 6) score and hand over the decision.
+
 ## Set it up for your business
 
 Nothing to edit. The skill opens by telling you what it will help you do, then asks about your organisation, what you want the project for, what "good" looks like and your standing rules (platforms, budget, where data may live, compliance). It never assumes them.
@@ -30,6 +34,10 @@ Created by **Fatima Mahdi**, Growth, GTM and Transformation Advisor (https://fat
 ## بالعربي
 
 **Repo Reality Check: تأكّد من حقيقة المشروع قبل ما تعتمده** — تقارن ما يُروَّج له عن مشروع مفتوح المصدر بما يثبته الكود فعلًا، وتفرز كل نتيجة إلى: دليل (Proof)، أو وعد (Promise)، أو فجوة (Gap)، وتقيّم الأمان والصيانة والترخيص، ثم تعطي حكمًا: اعتماد، تجربة محدودة، مراقبة، تجنّب، أو أدلة غير كافية.
+
+- **الوظيفة:** التحقق من مشروع على GitHub يتروّج له، بمقارنة الكلام بما يثبته الكود والتاريخ والإصدارات.
+- **المخرجات:** الحكم (اعتماد، تجربة محدودة، مراقبة، تجنّب، أو أدلة غير كافية)، وجدول الادعاء مقابل الدليل مع الروابط، وبطاقة تقييم، والخطوة الجاية لكل فجوة.
+- **سير العمل:** أسئلة قصيرة، ثم ملخص الفهم، ثم تحويل الكلام الترويجي إلى ادعاءات، ثم قراءة الكود بدون تشغيله، ثم تصنيف كل نتيجة دليل أو وعد أو فجوة، ثم التقييم والتسليم.
 
 **ما تحتاج تعدّل أي ملف:** المهارة تبدأ بتعريف بسيط عن اللي بتساعدك فيه، وبعدها تسألك عن جهتك ووش تبي من المشروع وشروطك الثابتة مثل الأنظمة والميزانية ومكان حفظ البيانات.
 

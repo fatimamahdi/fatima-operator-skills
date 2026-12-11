@@ -5,6 +5,10 @@
 
 A 12-stage method that turns a vague marketing request ("make some posts", "we need an ad") into a diagnosed problem, an evidence-backed insight, one proposition, a selected creative idea, a connected channel system and a measurement plan. It also covers creative feedback, experiments and training creative marketers. For marketers, strategists, founders and agencies in any industry.
 
+- **Function:** diagnose the real marketing problem, then build the strategy, creative brief, idea, channel plan and measurement. Shelf: Marketing plan & strategy. Bundle: B01 Strategy & business direction.
+- **Output:** diagnosis and evidence boundary, audience and tension, behaviour objective, proposition and proof, creative routes with one recommended idea, message and channel plan, example executions, measurement plan, risks and the next action.
+- **Workflow:** 1) Step 0 questions; 2) play back what was understood; 3) diagnose where customers stop; 4) find the insight and one proposition; 5) generate and choose the creative idea; 6) plan channels and measurement, then hand over.
+
 ## Set it up for your business
 
 Nothing to edit. The skill opens by telling you what it will help you do, then asks about your business, offer, audience, market and goal. Use your own facts: past campaigns, customer questions, reviews and results make the work much better. If you have a brand guide, share it when asked. The skill never invents colours, fonts, tone or numbers.
@@ -37,6 +41,10 @@ Created by **Fatima Mahdi**, Growth, GTM and Transformation Advisor (https://fat
 ## بالعربي
 
 **الاستراتيجية التسويقية الإبداعية** — منهجية من ١٢ مرحلة تحوّل طلباً تسويقياً مبهماً إلى مشكلة واضحة، ورؤية مبنية على دليل، ووعد واحد، وفكرة إبداعية مختارة، ومنظومة قنوات مترابطة، وخطة قياس.
+
+- **الوظيفة:** تشخيص مشكلة التسويق الحقيقية، ثم بناء الاستراتيجية والبريف والفكرة وخطة القنوات والقياس.
+- **المخرجات:** التشخيص، والجمهور، والهدف السلوكي، والوعد والدليل، والأفكار الإبداعية مع فكرة موصى بها، وخطة الرسائل والقنوات، وأمثلة تنفيذ، وخطة القياس، والخطوة الجاية.
+- **سير العمل:** أسئلة قصيرة، ثم ملخص الفهم، ثم تشخيص وين يوقف العميل، ثم الرؤية والوعد، ثم الفكرة الإبداعية، ثم القنوات والقياس والتسليم.
 
 **ما تحتاج تعدّل أي ملف:** المهارة تبدأ بتعريف بسيط عن اللي بتساعدك فيه، وبعدها تسألك عن نشاطك وعرضك وجمهورك وسوقك وهدفك. شاركها بياناتك الحقيقية ودليل علامتك التجارية إذا عندك، وما راح تخترع ألوان ولا خطوط ولا أرقام.
 

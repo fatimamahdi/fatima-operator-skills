@@ -26,6 +26,10 @@ You get views, clicks or enquiries but not the sales you need, or someone has as
 
 First, I'll ask you a few questions about your business, so everything is built on your facts, not guesses.
 
+- **Function:** diagnose the real marketing problem, then build the strategy, creative brief, idea, channel plan and measurement. Shelf: Marketing plan & strategy. Bundle: B01 Strategy & business direction.
+- **Output:** diagnosis and evidence boundary, audience and tension, behaviour objective, proposition and proof, creative routes with one recommended idea, message and channel plan, example executions, measurement plan, risks and the next action.
+- **Workflow:** 1) Step 0 questions; 2) play back what was understood; 3) diagnose where customers stop; 4) find the insight and one proposition; 5) generate and choose the creative idea; 6) plan channels and measurement, then hand over.
+
 ## Step 0: Ask before you build (required)
 
 Many people using this skill are not marketers. Never start the work from guesses. Before you plan, write, design, check or recommend anything:
